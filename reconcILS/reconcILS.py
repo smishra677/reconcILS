@@ -1018,7 +1018,7 @@ class reconcils:
                             
 
 
-                            duplication_cost =recon_right.cost+recon_left.cost+self.D_cost
+                            duplication_cost =(recon_right.cost+recon_left.cost)*self.L_cost+self.D_cost
 
 
 
@@ -1039,7 +1039,7 @@ class reconcils:
                             recon_1.find_loss_sp(recon_1)
                             
 
-                            NNI_cost=recon_1.cost+(Initial_multiple_mapping- cost)*self.I_cost
+                            NNI_cost=recon_1.cost*self.L_cost+(Initial_multiple_mapping- cost)*self.I_cost
 
                             #duplication_cost=recon_1_cost
 
