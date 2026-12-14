@@ -1,6 +1,6 @@
 # reconcILS
 
-## Reconcile Gene Tree with Species Tree
+## Reconcile Gene Tree with Species Tree Version v0.4.0
 
 ## Requirements
 This package has the following requirements:
