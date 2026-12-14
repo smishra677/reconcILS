@@ -1,4 +1,4 @@
-# reconcILS
+# reconcILS v0.5.0
 
 
 **Gene-tree reconciliation with duplication, incomplete lineage sorting, and  loss**
